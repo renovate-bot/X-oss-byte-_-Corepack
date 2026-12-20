@@ -1342,9 +1342,9 @@ __metadata:
   linkType: hard
 
 "@types/which@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "@types/which@npm:3.0.0"
-  checksum: 601467cc37d5667026067fa4e7a59d456310c67dbb313fc1a3408981265e9b00f487f1806c25c170027813113fedac97d47bfabdb63720a0bcd595915adeb008
+  version: 3.0.5
+  resolution: "@types/which@npm:3.0.5"
+  checksum: bae5498482bd503bd1d670977a5cddf3d39c383ee53b588741b6d9cef6bf172a8a14b731eddf1ae1190f4ff65acd3d5b2e671d3a96a5de64c97c8a7db77a498c
   languageName: node
   linkType: hard
 
